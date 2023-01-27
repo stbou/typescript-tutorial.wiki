@@ -1,1 +1,8 @@
-Hello world
+* GET
+
+* PUT 
+
+* UPDATE
+
+
+
